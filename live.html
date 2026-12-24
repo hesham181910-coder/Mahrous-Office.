@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>مكتب محروس | مساحة العمل المرئية</title>
+<style>
+:root{color-scheme:dark;--bg:#091321;--panel:#142237;--line:#2b405b;--text:#eff6ff;--muted:#9db0c8;--mint:#60dfbd}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#25415e,#091321 65%);color:var(--text);font-family:Tahoma,Arial,sans-serif}
+header{padding:16px 3vw;display:flex;justify-content:space-between;align-items:center;gap:14px;border-bottom:1px solid #ffffff18;background:#0a1423ed;position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#60dfbd,#7caeff);display:grid;place-items:center;color:#071622;font-size:24px;font-weight:bold}.brand h1{font-size:18px;margin:0 0 4px}.brand small,.muted{color:var(--muted)}
+.live{font-size:12px;border:1px solid #35516d;border-radius:30px;padding:8px 12px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#60dfbd;margin-left:6px;box-shadow:0 0 10px #60dfbd}
+main{max-width:1600px;margin:auto;padding:22px 3vw 45px}.top{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap}.top h2{margin:0 0 7px;font-size:clamp(22px,3vw,34px)}.top p{margin:0;color:var(--muted);line-height:1.8;font-size:13px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}button,select{font:inherit;color:var(--text);background:#1b3049;border:1px solid #3b5573;border-radius:10px;padding:10px 13px}button{cursor:pointer}button:hover{border-color:var(--mint)}button.primary{background:var(--mint);color:#092019;border-color:var(--mint);font-weight:bold}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}.stat,.sidepanel{background:linear-gradient(145deg,#172940,#101d30);border:1px solid var(--line);border-radius:14px;padding:13px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:24px;margin-top:6px}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:14px}.stage{background:#101d2d;border:1px solid var(--line);border-radius:16px;padding:10px;overflow:hidden}.stagehead{display:flex;justify-content:space-between;align-items:center;padding:6px 7px 12px}.stagehead b{font-size:14px}.stagehead span{font-size:11px;color:var(--muted)}canvas{display:block;width:100%;height:auto;aspect-ratio:14/9;border-radius:10px;background:#15283a}
+.side{display:flex;flex-direction:column;gap:12px}.sidepanel h3{font-size:14px;margin:0 0 12px}.team{display:grid;gap:8px}.teamrow{display:flex;justify-content:space-between;gap:8px;font-size:12px;padding:8px;background:#ffffff08;border-radius:8px}.ok{color:#60dfbd}.busy{color:#f2c66d}.feed{font-size:12px;line-height:1.9;color:#c4d3e5}.notice{font-size:11px;color:var(--muted);line-height:1.8;margin:12px 0 0}
+@media(max-width:900px){.workspace{grid-template-columns:1fr}.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){header{align-items:flex-start}.live{display:none}.stats{grid-template-columns:repeat(2,1fr)}.side{grid-template-columns:1fr}.controls button{flex:1}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">م</div><div><h1>مكتب محروس</h1><small>مساحة العمل المرئية</small></div></div><div class="live"><span class="dot"></span> المحاكاة تعمل الآن</div></header>
+<main>
+<section class="top"><div><h2>أهلاً بك في مكتب الفريق 👋</h2><p>شاهد الموظفين وهم يعملون ويتحركون بين الأقسام. اضغط على أي موظف لمعرفة دوره، أو ابدأ اجتماعًا لترى الفريق ينتقل إلى قاعة الاجتماعات.</p></div></section>
+<div class="controls">
+<button class="primary" id="work">▶ يوم العمل</button><button id="meeting">🤝 ابدأ اجتماع</button><button id="patrol">🕵️ جولة المشرف</button><button id="coffee">☕ استراحة القهوة</button><button id="ping">🏓 بينج بونج</button><button id="return">↩ رجوع للمكاتب</button>
+<select id="department"><option value="">كل الأقسام</option><option>هندسة البرمجيات</option><option>الذكاء الاصطناعي</option><option>التصميم والرسوم</option><option>الصوت والتفاعل</option><option>ضمان الجودة</option><option>الأنظمة والإصدار</option><option>مكاتب التخصص</option><option>Full-Stack</option><option>التنسيق والإدارة</option></select>
+</div>
+<div class="stats"><div class="stat"><small>الأدوار المسجلة</small><strong>151</strong></div><div class="stat"><small>الشخصيات الظاهرة</small><strong id="visible">60</strong></div><div class="stat"><small>حالة المكتب</small><strong id="status">عمل</strong></div><div class="stat"><small>المشرفون</small><strong>4</strong></div></div>
+<div class="workspace">
+<section class="stage"><div class="stagehead"><b>🏢 الطابق الرئيسي — عرض حي للمحاكاة</b><span id="clock">الفريق على مكاتبه</span></div><canvas id="floor" width="1400" height="900" aria-label="مشهد مرئي لموظفين كرتونيين يعملون في مكتب محروس"></canvas></section>
+<aside class="side">
+<section class="sidepanel"><h3>👥 الأقسام</h3><div class="team" id="teams"></div></section>
+<section class="sidepanel"><h3>🧑‍💻 الموظف المحدد</h3><div class="feed" id="person">اضغط على أي شخصية داخل المكتب لعرض تفاصيل دورها.</div></section>
+<section class="sidepanel"><h3>📋 نشاط المكتب</h3><div class="feed" id="activity">بدأ يوم العمل. الموظفون في أماكنهم.</div></section>
+<section class="sidepanel"><h3>☕ ركن الاستراحة</h3><div class="feed">ركن قهوة ومشروبات ساخنة، ومنطقة بينج بونج. استخدم الأزرار لمشاهدة انتقال الشخصيات إليها.</div><p class="notice">تنبيه: هذه نسخة محاكاة بصرية للشخصيات والأدوار، وليست اتصالًا بموظفين بشريين أو 151 وكيل ذكاء اصطناعي فعليًا. سيتم عرض الحالة الحقيقية عند ربط مصدر تشغيل موثّق.</p></section>
+</aside>
+</div>
+</main>
+<script src="./live-office.js"></script>
+</body></html>
