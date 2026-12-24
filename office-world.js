@@ -25,7 +25,7 @@
       <canvas id="mahrousWorld" aria-label="محاكاة حركة أدوار فريق محروس" style="display:block;width:100%;height:520px;touch-action:pan-y"></canvas>
       <div style="position:absolute;bottom:10px;right:12px;padding:6px 9px;border-radius:8px;background:#091321dd;color:#c9d9eb;font-size:11px" id="worldHint">اضغط على أي شخصية لتتبعها</div>
     </div>
-    <p class="notice" style="margin-bottom:0">هذه محاكاة بصرية للأدوار التنظيمية الـ151 وليست دليلًا على وجود 151 وكيل ذكاء اصطناعي متصل. حالة الوكلاء الفعلية تُعرض فقط من مصدر تشغيل موثّق.</p>`;
+    <p class="notice" style="margin-bottom:0">هذه محاكاة بصرية للأدوار التنظيمية الـ151 وليست دليلًا على وجود 151 وكيل ذكاء اصطناعي متصل. حالة الوكلاء الفعلية تُعرض فقط من مصدر تشغيل موثّق. لا يوجد نظام بونص أو مكافآت مالية للموظفين؛ التقييم يعتمد على جودة العمل وقبوله فقط.</p>`;
   root.insertBefore(section, oldLayout);
   const canvas = section.querySelector("#mahrousWorld"), ctx = canvas.getContext("2d");
   const state = section.querySelector("#worldState"), hint = section.querySelector("#worldHint");
