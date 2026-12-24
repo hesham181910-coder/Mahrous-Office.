@@ -53,4 +53,5 @@ $('meetingBtn').addEventListener('click',()=>{$('activity').textContent='🤝 ت
 async function refresh(){ $('connection').textContent='جارٍ التحديث…';try{const r=await fetch('./office-data.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('no feed');const d=await r.json();$('issues').textContent=d.open_issues??'—';$('builds').textContent=d.workflow_runs??'—';$('updated').textContent='آخر تحديث: '+new Date(d.generated_at).toLocaleString('ar-EG');$('connection').textContent='بيانات GitHub متصلة';const items=[...(d.items||[])];$('feed').innerHTML=items.length?items.map(x=>'<div class="feeditem"><i>'+((x.kind==='PR')?'🔀':(x.kind==='Build')?'⚙️':'📌')+'</i><p>'+esc(x.title)+'<br><small>'+esc(x.detail||'')+'</small></p></div>').join(''):'<div class="feeditem"><i>✅</i><p>لا توجد أحداث حديثة في المصدر.</p></div>';}catch(e){$('connection').textContent='محاكاة مباشرة — الربط غير مفعّل';$('updated').textContent='لم يتم نشر مصدر GitHub بعد';}}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 $('refresh').addEventListener('click',refresh);refresh();setInterval(refresh,60000);
-</script></body></html>
+</script><script src="./office-world.js"></script>
+</body></html>
