@@ -1,29 +1,17 @@
 {
-  "generated_at": "2026-12-24T21:14:16.845Z",
-  "source_repository": "hesham181910-coder/Mahrous",
-  "source_visibility": "private",
-  "open_issues": 1,
-  "workflow_runs": null,
+  "generated_at": "2026-12-24T00:00:00Z",
+  "source": "Mahrous private repository",
+  "sync_status": "awaiting_secret",
   "items": [
     {
-      "kind": "Issue",
-      "title": "#1 — Establish the Mahrous engineering execution workflow",
-      "detail": "مفتوحة • آخر تحديث 24 ديسمبر 2026 • https://github.com/hesham181910-coder/Mahrous/issues/1"
-    },
-    {
-      "kind": "Commit",
-      "title": "Add Mahrous development team structure and quality gates",
-      "detail": "آخر Commit مرصود • 1e511288879e5067aefb298023b39c45e0655f9e • https://github.com/hesham181910-coder/Mahrous/commit/1e511288879e5067aefb298023b39c45e0655f9e"
-    },
-    {
-      "kind": "Review",
-      "title": "بوابة الجودة",
-      "detail": "لا توجد Status Checks مسجلة على الـ commit الذي تمت مراجعته."
-    },
-    {
-      "kind": "Note",
+      "kind": "Sync",
       "title": "حالة الربط",
-      "detail": "هذه لقطة بيانات تمت مزامنتها من المستودع الخاص عبر اتصال GitHub؛ التحديث التلقائي المستمر يحتاج صلاحية آمنة بين المستودعين."
+      "detail": "المكتب يعرض بيانات حالة عامة فقط. إعداد صلاحية المزامنة الآمنة قيد الإكمال."
+    },
+    {
+      "kind": "Privacy",
+      "title": "حماية البيانات",
+      "detail": "لا يتم نشر الشيفرة أو عناوين المهام أو أسماء الفروع أو بيانات الحسابات."
     }
   ]
 }
